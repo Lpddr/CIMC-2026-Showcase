@@ -1,0 +1,16 @@
+# Keil-generated output; source and project configuration stay versioned.
+**/Objects/
+**/Listings/
+*.uvguix.*
+*.bak
+*.log
+
+# Python-generated cache.
+__pycache__/
+*.pyc
+
+# Local milestone study notes: keep them on this computer only.
+2026 CIMC v2/M*_开发学习与面试笔记.md
+
+# Local rebuild plan: keep it for study, do not publish it to GitHub.
+2026_CIMC工业嵌入式_从零复刻开发规划.md
